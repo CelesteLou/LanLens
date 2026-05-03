@@ -299,11 +299,12 @@ export default function Settings() {
                 <select
                   className="input-field"
                   value={lang}
-                  onChange={(e) => setLang(e.target.value as 'en' | 'de' | 'it')}
+                  onChange={(e) => setLang(e.target.value as 'en' | 'de' | 'it' | 'zh')}
                 >
                   <option value="en">English</option>
                   <option value="de">Deutsch</option>
                   <option value="it">Italiano</option>
+                  <option value="zh">中文</option>
                 </select>
               </div>
 
